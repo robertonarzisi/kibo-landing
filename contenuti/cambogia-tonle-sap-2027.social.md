@@ -2,7 +2,7 @@
 
 > Grafiche: `assets/social/cambogia-tonle-sap-2027-post.jpg` (1080×1350) e `-story.jpg` (1080×1920),
 > da generare con `scripts/social.py cambogia-tonle-sap-2027` dalla hero `assets/hero/cambogia-tonle-sap-2027.jpg`
-> (villaggio di palafitte sull'acqua con le barche a riva, foto del prodotto in Travel Compositor).
+> (una torre di Angkor Wat sotto il cielo azzurro: foto CC0 da Wikimedia Commons).
 > **Nessuna pubblicazione senza approvazione di Roberto** (tabella `Contenuti Social`, record
 > CAM-2027-TS9-IG-01 e CAM-2027-TS9-FB-01, data prevista martedì 22/12/2026: unico contenuto della newsletter).
 > Landing: https://go.kibotours.com/viaggi/cambogia-tonle-sap-2027/
@@ -47,6 +47,6 @@ Testo in grafica. Sticker link alla landing.
 - La pagina va rigenerata prima della pubblicazione con la data aggiornata nei dati parametrici: generata il 03/12, il listino conta 47 partenze dal 7 dicembre e mostra dicembre «da 1.745 €»; dal 22/12 la sola partenza di dicembre è il 28, a 1.935 €.
 - Da chiedere al fornitore: se le partenze sono garantite e con quanti partecipanti minimo e massimo; se la guida in italiano è la stessa per tutto il giro; se la barca a Kompong Luong e la corsa sul Bamboo Train sono comprese nella quota; importo del supplemento per la guida a bordo nei trasferimenti aeroportuali.
 - La scheda indica 2 notti finali a Siem Reap, il programma giorno per giorno ne prevede 3 (in pagina: 3, 8 notti in tutto).
-- La foto mostra un villaggio di palafitte, non un villaggio galleggiante: nei testi che accompagnano la grafica non scrivere che è Kompong Luong.
+- La foto mostra una torre di Angkor Wat (CC0, Wikimedia Commons): dal 03/12/2026 sostituisce il villaggio di palafitte, su richiesta di Roberto.
 - Categoria Upgrade degli alberghi: su richiesta.
 - Pagamenti e penali: rimando alle condizioni generali di vendita Kibo.
