@@ -318,6 +318,7 @@ VIAGGI = {
         "cta": "",
     },
     "namibia-fly-drive-2027": {"kicker": "NAMIBIA · FLY & DRIVE 2027", "title": ["La Namibia", "al volante"], "info1": "Kalahari, Sossusvlei, Swakopmund ed Etosha", "info2": "12 giorni, auto compresa · da 3.385 € a persona", "focus_x": 0.5, "focus_y": 0.5, "ribbon": "SI PARTE OGNI GIORNO", "ribbon_style": "evidenza", "cta": ""},
+    "giappone-semplicemente-2027": {"kicker": "GIAPPONE · GUIDA A TOKYO E KYOTO", "title": ["Semplicemente", "Giappone"], "info1": "Tokyo, Kyoto, Kanazawa e Takayama in ryokan", "info2": "10 giorni · da 2.165 € a persona", "focus_x": 0.62, "focus_y": 0.5, "velo": "forte", "ribbon": "JAPAN RAIL PASS DI 7 GIORNI", "ribbon_style": "evidenza", "cta": ""},
     # Auguri 2026-27 (newsletter e social del 24/12 e del 31/12): niente landing, foto prese da altre hero
     "auguri-natale-2026": {"hero": "new-york-inverno-2026-27", "kicker": "DA TUTTI NOI DI KIBO", "title": ["Buon", "Natale"], "info1": "Grazie per i viaggi fatti insieme nel 2026", "info2": "Buone feste a te e a chi viaggia con te", "focus_x": 0.5, "focus_y": 0.5, "velo": "forte", "velo_alto": True, "ribbon": "", "ribbon_style": "evidenza", "cta": ""},
     "auguri-buon-anno-2027": {"hero": "vietnam-nord-sud-2027", "kicker": "DA TUTTI NOI DI KIBO", "title": ["Buon", "2027"], "info1": "Che sia un anno di partenze", "info2": "Buon anno a te e a chi viaggia con te", "focus_x": 0.55, "focus_y": 0.5, "velo_alto": True, "ribbon": "", "ribbon_style": "evidenza", "cta": ""},

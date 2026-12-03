@@ -1,0 +1,368 @@
+{
+  "_nota": "Dati parametrici del package Travel Compositor 70931861 «Semplicemente Giappone» (microsito kibotours, rif. esterno 18476, scheda con sola lingua IT), letti via API il 03/12/2026. Categoria Standard (modalityName «Standard-»). 10 giorni / 9 notti da Tokyo a Tokyo (3 Tokyo, 3 Kyoto, 1 Kanazawa, 1 Takayama in ryokan, 1 Tokyo), 9 colazioni e 1 cena in ryokan, Japan Rail Pass di 7 giorni in seconda classe. Guida in italiano solo il giorno 2 (Tokyo, giornata intera) e il giorno 4 (Kyoto, pomeriggio); assistente in italiano dall'aeroporto all'albergo il giorno 1; giorni 3, 5 e 6 liberi; giorni 7, 8 e 9 in treno senza assistenza; supporto telefonico in italiano per tutto il soggiorno. Calendario TC: 68 date dal 02/02/2027 al 18/04/2028, 55 di martedì e 13 di domenica, con alcune settimane senza partenza. Quote = prezzi di vendita TC per persona in doppia, armonizzati ±4 % alla mediana ma mai sopra il prezzo TC della data, poi soglia psicologica (prezzi.py, 03/12/2026): 2.170,66 → 2.165 (29 date: 02/02–09/03, giugno, 03/08–14/09, 14 e 21/12/2027, 04/01–14/03/2028); 2.281,98 → 2.275 (9 date: 11–25/05, 06–27/07, 28/09 e 05/10/2027); 2.448,95 → 2.445 (30 date: 16/03–20/04/2027, 10/10–05/12/2027, 19/03–18/04/2028). Voli ESCLUSI; trasferimento da Tokyo all'aeroporto dell'ultimo giorno escluso; supplemento per l'assistenza notturna sugli arrivi serali e notturni (importo non presente in TC). Supplemento singola non presente in TC: su richiesta. Newsletter di martedì 15/12/2026, unico contenuto.",
+  "oggi": "2026-12-03",
+  "cta_url": "mailto:booking@kibotours.com?subject=Richiesta%20quota%20-%20Semplicemente%20Giappone%202027",
+  "cta_label": "Richiedi la quota",
+  "contact_url": "https://www.kibotours.com",
+  "viaggio": {
+    "tipo": "catalogo",
+    "trip_id": "JPN-2027-SG10",
+    "nome_commerciale": "Semplicemente Giappone: Tokyo, Kyoto, Kanazawa e Takayama con il Japan Rail Pass",
+    "destinazione": "Tokyo, Kyoto, Kanazawa, Takayama",
+    "notti": 9,
+    "partenze": [
+      {
+        "data": "2027-02-02",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-02-09",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-02-16",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-02-23",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-03-02",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-03-09",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-03-16",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-03-21",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-03-23",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-03-28",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-03-30",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-04-04",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-04-11",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-04-13",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-04-18",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-04-20",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-05-11",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-05-18",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-05-25",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-06-01",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-06-08",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-06-15",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-06-22",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-06-29",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-07-06",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-07-13",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-07-20",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-07-27",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-08-03",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-08-17",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-08-24",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-08-31",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-09-07",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-09-14",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-09-28",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-10-05",
+        "prezzo": 2275,
+        "prezzo_listino": 2281.98
+      },
+      {
+        "data": "2027-10-10",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-10-12",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-10-19",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-10-31",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-11-02",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-11-09",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-11-16",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-11-23",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-11-30",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-12-05",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2027-12-14",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2027-12-21",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-01-04",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-01-11",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-01-18",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-01-25",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-02-01",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-02-08",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-02-15",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-02-22",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-03-07",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-03-14",
+        "prezzo": 2165,
+        "prezzo_listino": 2170.66
+      },
+      {
+        "data": "2028-03-19",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-03-21",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-03-26",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-03-28",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-04-02",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-04-04",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-04-09",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-04-11",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-04-16",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      },
+      {
+        "data": "2028-04-18",
+        "prezzo": 2445,
+        "prezzo_listino": 2448.95
+      }
+    ],
+    "partenze_note": "68 partenze dal 2 febbraio 2027 al 18 aprile 2028: 55 di martedì e 13 di domenica",
+    "supplemento_singola": null,
+    "fonte": {
+      "sistema": "travelcompositor",
+      "package_id": 70931861,
+      "external_reference": "18476",
+      "aggiornato": "2026-12-03"
+    },
+    "date_testo": "68 partenze, feb 2027 – apr 2028",
+    "landing_status": "pronta_per_verifica",
+    "quota_da": 2165,
+    "tc_package_id": 70931861
+  }
+}
