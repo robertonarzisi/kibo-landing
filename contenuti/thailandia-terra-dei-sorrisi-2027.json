@@ -1,0 +1,62 @@
+{
+  "_stato": "BOZZA del 03/12/2026, pronta_per_verifica: contenuto della newsletter di giovedì 03/12/2026 (un solo contenuto per newsletter; Thailandia scelta da Roberto il 03/12 al posto dello Sri Lanka), post social giovedì 03/12. Testo in voce Kibo riscritto dal package Travel Compositor 70932143 «La Terra dei Sorrisi - Bangkok e il Nord, 7 Giorni» (rif. esterno 25781; il testo TC non si pubblica com'è; dati letti il 03/12/2026). Guida: la scheda TC ha la sola lingua IT e fra i servizi inclusi c'è «trasferimento e visite con la guida parlante italiano»; il trasferimento d'arrivo a Bangkok è con autista, senza guida. Notti: il programma giorno per giorno ne dà 2 a Chiang Mai (la tabella tappe della scheda ne indica 1: refuso della scheda, 6 notti in tutto). Da chiedere al fornitore: importo del supplemento obbligatorio per il trasferimento dell'ultimo giorno con voli dopo le 13; se il tour è collettivo, con quale minimo e massimo di partecipanti, e se le partenze sono garantite (in pagina non lo si afferma). Pagamenti e penali: rimando alle condizioni generali di vendita Kibo. Hero: guardiano e chedi dorato del Grand Palace di Bangkok, foto di destinazione Travel Compositor (uso libero).",
+  "slug": "thailandia-terra-dei-sorrisi-2027",
+  "area": "oriente",
+  "titolo": "Thailandia, la Terra dei Sorrisi: Bangkok, Sukhothai, il Triangolo d'Oro e Chiang Mai",
+  "eyebrow": "Thailandia · 7 giorni da Bangkok a Chiang Mai, con guida in italiano",
+  "strillo": "Sette giorni da Bangkok a Chiang Mai con guida in italiano: il Grand Palace e i canali di Bangkok, le antiche capitali di Ayutthaya e Sukhothai, il Tempio Blu e il Tempio Bianco di Chiang Rai, il Triangolo d'Oro sul Mekong e il Doi Suthep. Si parte ogni mercoledì e ogni domenica, da gennaio a ottobre 2027.",
+  "intro_titolo": "Da Bangkok al Nord, con due giorni interi nella capitale",
+  "intro": [
+    "È il viaggio classico della Thailandia, con in più due notti a Bangkok e una giornata intera di visite tra il Grand Palace, il Wat Pho, il Wat Arun e i canali in long tail boat, poi la strada verso Nord passando per Ayutthaya, Lopburi e Sukhothai, fino a Chiang Rai, al Triangolo d'Oro e a Chiang Mai. Sei notti in albergo, sei colazioni, quattro pranzi e tre cene, gli ingressi e le visite con guida parlante italiano sono compresi.",
+    "Si parte due volte a settimana, il mercoledì e la domenica, da gennaio a ottobre 2027: si combina facilmente con i voli e con qualche giorno di mare dopo il tour, che finisce all'aeroporto di Chiang Mai. I voli li quotiamo insieme al viaggio."
+  ],
+  "durata_label": "7 giorni / 6 notti da Bangkok a Chiang Mai",
+  "fatti_extra": [
+    {"etichetta": "Formula", "valore": "tour con guida parlante italiano per visite e trasferimenti; all'arrivo a Bangkok trasferimento privato con autista"},
+    {"etichetta": "Notti", "valore": "2 a Bangkok, 1 a Sukhothai, 1 a Chiang Rai, 2 a Chiang Mai"},
+    {"etichetta": "Pasti", "valore": "6 colazioni, 4 pranzi e 3 cene"},
+    {"etichetta": "Inizio e fine", "valore": "arrivo all'aeroporto Suvarnabhumi di Bangkok il giorno 1; fine all'aeroporto di Chiang Mai il giorno 7"}
+  ],
+  "giorni": [
+    {"giorno": "1", "titolo": "Bangkok", "testo": "Arrivo all'aeroporto internazionale Suvarnabhumi, accoglienza e trasferimento privato in albergo con autista. La camera è garantita già dalle 9 del mattino. Resto della giornata libero. Per chi atterra entro le 15 è compresa la serata di Muay Thai al Rajadamnoen Stadium, lo stadio storico di Bangkok dove questa arte marziale ha preso forma: i combattimenti, accompagnati da luci e immagini storiche proiettate sulla cupola che ne raccontano le origini. Il trasferimento allo stadio è con autista, il rientro in albergo è libero. Notte a Bangkok."},
+    {"giorno": "2", "titolo": "Bangkok: il Grand Palace, i templi e i canali", "testo": "Dopo colazione, il Wat Traimit, con la più grande statua del Buddha in oro massiccio al mondo, e il Wat Pho, con il Buddha reclinato lungo 46 metri. Poi il Grand Palace, il complesso reale, e al suo interno il Wat Phra Kaew, che custodisce il Buddha di Smeraldo. Pranzo in un ristorante locale. Nel pomeriggio si sale su una long tail boat, la barca tradizionale, per navigare il Chao Phraya e i khlong, i canali, tra le case su palafitte, fino al Wat Arun, affacciato sul fiume. Colazione e pranzo compresi. Notte a Bangkok."},
+    {"giorno": "3", "titolo": "Ayutthaya, Lopburi e Sukhothai", "testo": "Partenza per Ayutthaya, capitale del regno del Siam per quattro secoli, sul fiume Chao Phraya a circa 76 chilometri da Bangkok: il parco archeologico è patrimonio dell'umanità UNESCO. Si visitano il Wat Chaimongkol, centro di una comunità di monache buddhiste, il Wat Mahathat, con la testa del Buddha avvolta dalle radici di un albero, e il Wat Phra Sri Sanphet, in origine cappella reale e il tempio più vasto dell'area. A Lopburi sosta al Phra Prang Sam Yod, santuario induista in stile khmer con tre torri, dimora di centinaia di macachi. Pranzo in ristorante locale e arrivo a Sukhothai. Colazione, pranzo e cena compresi. Notte a Sukhothai."},
+    {"giorno": "4", "titolo": "Il parco storico di Sukhothai e Chiang Rai", "testo": "Mattina nel parco storico di Sukhothai, patrimonio UNESCO dal 1991: tra prati, stagni e fiori di loto, le rovine della capitale del regno, del tredicesimo e quattordicesimo secolo. Il nome Sukhothai significa «alba della felicità». La visita comprende il Wat Si Chum, che custodisce un'imponente immagine del Buddha alta 15 metri. Pranzo in ristorante locale e strada verso Chiang Rai, dove all'arrivo si visita il Wat Rong Suea Ten, il Tempio Blu, con le sue tonalità zaffiro e le decorazioni dorate. Colazione, pranzo e cena compresi. Notte a Chiang Rai."},
+    {"giorno": "5", "titolo": "Il Triangolo d'Oro, il Tempio Bianco e Chiang Mai", "testo": "Dopo colazione si raggiunge il Triangolo d'Oro: dalla cima del colle la vista sul Mekong e sul suo affluente Ruak, che segnano il confine tra Thailandia, Myanmar e Laos. Visita del Museo dell'Oppio, con le testimonianze storiche sulla coltivazione e sul commercio dell'oppio, e sosta al Wat Rong Khun, il Tempio Bianco, progettato dal pittore Chalermchai Kositpipat: avviato nel 1997, è ancora in costruzione, bianco e rivestito di specchietti che riflettono la luce. Pranzo in ristorante locale e proseguimento per Chiang Mai, con la salita al Wat Doi Suthep, il tempio più famoso della città, se possibile all'ora dei canti serali dei monaci. Colazione, pranzo e cena compresi. Notte a Chiang Mai."},
+    {"giorno": "6", "titolo": "Chiang Mai", "testo": "Mattina libera, per riposare o per un'escursione facoltativa; pranzo libero. Nel primo pomeriggio il Wat Suan Dok, il monastero che conserva le ceneri dei membri della famiglia reale, dove si partecipa a una breve cerimonia di benedizione e si riceve al polso un braccialetto di buon auspicio. Poi, a bordo di un tuk tuk elettrico, lungo le antiche mura fino al monumento dei Tre Re e al Wat Phra Sing, in stile Lanna. Il resto del pomeriggio è libero in centro, tra le bancarelle del mercato e lo street food. La navetta dal centro all'albergo parte intorno alle 21. Colazione compresa. Notte a Chiang Mai."},
+    {"giorno": "7", "titolo": "Chiang Mai e partenza", "testo": "Colazione in albergo e trasferimento all'aeroporto di Chiang Mai in tempo per il volo di proseguimento: conviene sceglierne uno in partenza entro le 13."}
+  ],
+  "incluso": [
+    "6 notti in camera doppia in alberghi di categoria Standard: Pipa Hotel a Bangkok, Le Charme Hotel a Sukhothai, Phowadol Resort a Chiang Rai, Amora Tapae Hotel a Chiang Mai, o similari",
+    "6 colazioni, 4 pranzi in ristorante locale e 3 cene",
+    "Visite e trasferimenti con guida parlante italiano",
+    "Trasferimento privato dall'aeroporto di Bangkok all'albergo il giorno 1, con autista, e camera disponibile dalle 9 del mattino",
+    "Serata di Muay Thai al Rajadamnoen Stadium, con trasferimento di andata, per chi atterra a Bangkok entro le 15",
+    "Biglietti d'ingresso a templi, musei, parchi e luoghi di interesse del programma",
+    "Giro in long tail boat sul Chao Phraya e sui canali di Bangkok e giro in tuk tuk elettrico a Chiang Mai",
+    "Tasse di soggiorno, IVA e facchinaggio"
+  ],
+  "non_incluso": [
+    "Voli dall'Italia e voli interni, con le tasse aeroportuali: li quotiamo insieme al viaggio",
+    "Supplemento per il trasferimento all'aeroporto di Chiang Mai dell'ultimo giorno, dovuto per i voli in partenza dopo le 13",
+    "Pasti non indicati nel programma e bevande",
+    "Escursioni facoltative e servizi opzionali",
+    "Mance per guida e autisti e spese personali",
+    "Assicurazione medico-bagaglio-annullamento: la quotiamo a parte",
+    "Tutto quanto non indicato alla voce «la quota comprende»"
+  ],
+  "sistemazione_titolo": "Gli alberghi",
+  "sistemazione": [
+    "Categoria Standard, quella della quota: Pipa Hotel a Bangkok, Le Charme Hotel a Sukhothai, Phowadol Resort a Chiang Rai, Amora Tapae Hotel a Chiang Mai, o strutture similari, in camera doppia.",
+    "Lo stesso tour si può prenotare in categoria Superiore, con il Legendha Hotel a Sukhothai, The Legend Resort a Chiang Rai e il Centara Riverside Hotel a Chiang Mai: la quota è su richiesta."
+  ],
+  "voli_testo": "La quota comprende il tour da Bangkok a Chiang Mai, non i voli: li quotiamo insieme al viaggio, con arrivo a Bangkok il giorno 1, meglio entro le 15 per non perdere la serata di Muay Thai, e partenza da Chiang Mai il giorno 7 entro le 13. Dopo il tour si può proseguire in aereo per il mare: ve lo quotiamo insieme.",
+  "documenti_testo": "Passaporto con almeno sei mesi di validità dalla data di rientro. Le condizioni di ingresso in Thailandia le verifichiamo alla prenotazione e ve le confermiamo per iscritto.",
+  "condizioni_extra": [
+    {"titolo": "Partenze e quote", "testo": "Si parte ogni mercoledì e ogni domenica, dal 6 gennaio al 31 ottobre 2027: 86 partenze. La quota è a persona in camera doppia, in alberghi di categoria Standard, e cambia secondo il periodo: è quella indicata nel listino di questa pagina."},
+    {"titolo": "L'ultimo giorno", "testo": "Il trasferimento all'aeroporto di Chiang Mai è compreso per i voli in partenza entro le 13. Per i voli successivi è previsto un supplemento, che vi indichiamo alla prenotazione."},
+    {"titolo": "Camera singola", "testo": "Il supplemento per la camera singola si quota su richiesta."},
+    {"titolo": "Pagamenti e penali applicate in caso di cancellazione", "testo": "Per acconto, saldo e penali di cancellazione valgono le condizioni generali di vendita di Kibo, pubblicate su www.kibotours.com/condizioni-generali-di-vendita/."}
+  ],
+  "meta_description": "Thailandia con Kibo: 7 giorni da Bangkok a Chiang Mai con guida in italiano, tra Grand Palace, Ayutthaya, Sukhothai, Tempio Bianco, Triangolo d'Oro e Doi Suthep. Partenze ogni mercoledì e domenica, da gennaio a ottobre 2027."
+}

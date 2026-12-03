@@ -1,0 +1,458 @@
+{
+ "_nota": "Dati parametrici del package Travel Compositor 70932143 «La Terra dei Sorrisi - Bangkok e il Nord, 7 Giorni» (microsito kibotours, rif. esterno 25781, scheda con sola lingua IT), letti via API il 03/12/2026. Categoria Standard (modalityName «Standard-»). 7 giorni / 6 notti da Bangkok a Chiang Mai (2 Bangkok, 1 Sukhothai, 1 Chiang Rai, 2 Chiang Mai), 6 colazioni, 4 pranzi, 3 cene, visite e trasferimenti con guida parlante italiano (trasferimento d'arrivo a Bangkok con autista, senza guida). Calendario TC: 86 date, ogni mercoledì e ogni domenica dal 06/01 al 31/10/2027, nessun buco. Quote = prezzi di vendita TC per persona in doppia, armonizzati ±4 % alla mediana ma mai sopra il prezzo TC della data, poi soglia psicologica (prezzi.py, 03/12/2026): 06/01 1.132,78 → 1.125; dal 10/01 al 31/03 1.088,61 → 1.085; dal 04/04 al 31/10 1.125,71 → 1.125. Voli internazionali e interni ESCLUSI; supplemento obbligatorio per il trasferimento dell'ultimo giorno con voli da Chiang Mai dopo le 13 (importo non presente in TC). Supplemento singola non presente in TC: su richiesta. Newsletter di giovedì 03/12/2026, unico contenuto (scelta di Roberto del 03/12: Thailandia al posto dello Sri Lanka).",
+ "oggi": "2026-12-03",
+ "cta_url": "mailto:booking@kibotours.com?subject=Richiesta%20quota%20-%20Thailandia%20La%20Terra%20dei%20Sorrisi%202027",
+ "cta_label": "Richiedi la quota",
+ "contact_url": "https://www.kibotours.com",
+ "viaggio": {
+  "tipo": "catalogo",
+  "trip_id": "THA-2027-TDS7",
+  "nome_commerciale": "Thailandia, la Terra dei Sorrisi: Bangkok, Sukhothai, il Triangolo d'Oro e Chiang Mai",
+  "destinazione": "Bangkok, Ayutthaya, Lopburi, Sukhothai, Chiang Rai, Triangolo d'Oro, Chiang Mai",
+  "notti": 6,
+  "partenze": [
+   {
+    "data": "2027-01-06",
+    "prezzo": 1125,
+    "prezzo_listino": 1132.78
+   },
+   {
+    "data": "2027-01-10",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-01-13",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-01-17",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-01-20",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-01-24",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-01-27",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-01-31",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-03",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-07",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-10",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-14",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-17",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-21",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-24",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-02-28",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-03",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-07",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-10",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-14",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-17",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-21",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-24",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-28",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-03-31",
+    "prezzo": 1085,
+    "prezzo_listino": 1088.61
+   },
+   {
+    "data": "2027-04-04",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-07",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-11",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-14",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-18",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-21",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-25",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-04-28",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-02",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-05",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-09",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-12",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-16",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-19",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-23",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-26",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-05-30",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-02",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-06",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-09",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-13",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-16",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-20",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-23",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-27",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-06-30",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-04",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-07",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-11",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-14",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-18",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-21",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-25",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-07-28",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-01",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-04",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-08",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-11",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-15",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-18",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-22",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-25",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-08-29",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-01",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-05",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-08",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-12",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-15",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-19",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-22",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-26",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-09-29",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-03",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-06",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-10",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-13",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-17",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-20",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-24",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-27",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   },
+   {
+    "data": "2027-10-31",
+    "prezzo": 1125,
+    "prezzo_listino": 1125.71
+   }
+  ],
+  "partenze_note": "86 partenze: ogni mercoledì e ogni domenica, dal 6 gennaio al 31 ottobre 2027",
+  "supplemento_singola": null,
+  "fonte": {
+   "sistema": "travelcompositor",
+   "package_id": 70932143,
+   "external_reference": "25781",
+   "aggiornato": "2026-12-03"
+  },
+  "date_testo": "ogni mercoledì e domenica, gen – ott 2027",
+  "landing_status": "pronta_per_verifica",
+  "quota_da": 1085,
+  "tc_package_id": 70932143
+ }
+}

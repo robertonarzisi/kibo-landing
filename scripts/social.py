@@ -318,6 +318,7 @@ VIAGGI = {
         "cta": "",
     },
     "namibia-fly-drive-2027": {"kicker": "NAMIBIA · FLY & DRIVE 2027", "title": ["La Namibia", "al volante"], "info1": "Kalahari, Sossusvlei, Swakopmund ed Etosha", "info2": "12 giorni, auto compresa · da 3.385 € a persona", "focus_x": 0.5, "focus_y": 0.5, "ribbon": "SI PARTE OGNI GIORNO", "ribbon_style": "evidenza", "cta": ""},
+    "thailandia-terra-dei-sorrisi-2027": {"kicker": "THAILANDIA · GUIDA IN ITALIANO", "title": ["La Terra", "dei Sorrisi"], "info1": "Bangkok, Sukhothai, Chiang Rai e Chiang Mai", "info2": "7 giorni · da 1.085 € a persona", "focus_x": 0.38, "focus_y": 0.4, "velo": "forte", "ribbon": "OGNI MERCOLEDÌ E DOMENICA", "ribbon_style": "evidenza", "cta": ""},
     "thailandia-isaan-mekong-2027": {"kicker": "THAILANDIA DEL NORDEST · ISAAN", "title": ["Isaan", "e il Mekong"], "info1": "Da Bangkok a Udon Thani, guida in italiano", "info2": "4 giorni · da 835 € a persona", "focus_x": 0.5, "focus_y": 0.5, "ribbon": "MASSIMO 8 PERSONE", "ribbon_style": "evidenza", "cta": ""},
     "grand-indochina-2027": {"kicker": "LAOS · VIETNAM · CAMBOGIA", "title": ["Grand", "Indochina"], "info1": "Da Luang Prabang ai templi di Angkor", "info2": "13 giorni, guida in italiano · da 1.475 € a persona", "focus_x": 0.4, "focus_y": 0.4, "ribbon": "26 PARTENZE DI DOMENICA", "ribbon_style": "evidenza", "cta": ""},
     "giappone-cuore-tokyo-kyoto-2027": {"kicker": "GIAPPONE · GUIDA IN ITALIANO", "title": ["Il cuore", "del Giappone"], "info1": "Tokyo e Kyoto, Shinkansen e bagaglio spedito", "info2": "7 giorni · da 1.635 € a persona", "focus_x": 0.55, "focus_y": 0.5, "ribbon": "SI PARTE ANCHE IN DUE", "ribbon_style": "evidenza", "cta": ""},
@@ -391,13 +392,13 @@ def crop_cover(img, w, h, focus_y=0.55, focus_x=0.5):
     top = max(0, min(top, nh - h))
     return img.crop((left, top, left + w, top + h))
 
-def gradient_overlay(size, color, y_start_frac, max_alpha):
+def gradient_overlay(size, color, y_start_frac, max_alpha, esp=1.25):
     w, h = size
     mask = Image.new("L", (1, h), 0)
     y0 = int(h * y_start_frac)
     for y in range(y0, h):
         t = (y - y0) / max(1, h - y0)
-        mask.putpixel((0, y), int(max_alpha * (t ** 1.25)))
+        mask.putpixel((0, y), int(max_alpha * (t ** esp)))
     mask = mask.resize((w, h))
     layer = Image.new("RGBA", (w, h), color + (255,))
     layer.putalpha(mask)
@@ -465,7 +466,10 @@ def compose(slug, fmt):
     if fmt == "post":
         canvas = Image.new("RGBA", (W, H))
         canvas.paste(crop_cover(hero, W, H, focus_x=vg.get("focus_x", 0.5)).convert("RGBA"), (0, 0))
-        canvas.alpha_composite(gradient_overlay((W, H), TEAL_NOTTE, 0.30, 250))
+        # "velo": "forte" = sfumatura che parte prima e sale più in fretta: per le foto con molto dettaglio
+        # dietro ai testi (mosaici, folle, fogliame). Senza la chiave resta il velo di sempre.
+        y0, esp = (0.24, 0.85) if vg.get("velo") == "forte" else (0.30, 1.25)
+        canvas.alpha_composite(gradient_overlay((W, H), TEAL_NOTTE, y0, 250, esp))
         photo_bottom = H
     else:
         ph = 1150
