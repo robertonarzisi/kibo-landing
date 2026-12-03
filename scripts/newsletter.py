@@ -14,6 +14,10 @@ Specifica:
     {...}
   ]
 }
+Contenuti SENZA landing (auguri): nella specifica "tipo": "auguri" (diventa <meta name="kibo:tipo">, che il flusso MailUp usa
+per non pretendere il pulsante «VEDI IL PROGRAMMA COMPLETO») e nel blocco "grafica" (assets/social/<grafica>-post.jpg), "url"
+(dove porta l'immagine), "senza_pulsanti": true; "titolo" e "subject" non servono, gli a capo nel testo diventano <br>.
+Facoltativo "sommario" (<meta name="kibo:sommario">, il sommario della mail, massimo 100 caratteri).
 Il <title> NON deve contenere entità HTML: il flusso MailUp lo usa come oggetto senza decodificarlo (20/10/2026: «d'oro» → «d&#x27;oro»);
 qui l'apostrofo non viene escapato, ma negli oggetti conviene l'apostrofo tipografico ’.
 Le immagini si ricavano da assets/social/<slug>-post.jpg (1080×1350 → 600×750). Il layout è quello
@@ -30,15 +34,28 @@ TXT = 'padding:10px 36px 0 36px;font-family:Montserrat,Arial,sans-serif;font-siz
 
 
 def blocco(data, b):
-    url = f"https://go.kibotours.com/viaggi/{b['slug']}/"
+    url = b.get("url") or f"https://go.kibotours.com/viaggi/{b['slug']}/"
     img = f"https://go.kibotours.com/newsletter/{data}/{b['img']}"
+    testo = html.escape(b['testo']).replace("\n", "<br>")
+    if b.get("titolo"):
+        testo = f"<strong>{html.escape(b['titolo'])}</strong> · {testo}"
+    if b.get("senza_pulsanti"):
+        # contenuti senza landing (auguri): immagine e testo, nessun pulsante
+        return f"""
+<tr><td align="center" style="padding:28px 0 8px 0;">
+  <a href="{url}" target="_blank"><img src="{img}" width="600" alt="{html.escape(b['alt'], quote=True)}" style="display:block;width:600px;max-width:100%;height:auto;border:0;"></a>
+</td></tr>
+<tr><td style="{TXT}padding-bottom:26px;">
+{testo}
+</td></tr>
+"""
     mailto = "mailto:booking@kibotours.com?subject=" + urllib.parse.quote(b['subject'])
     return f"""
 <tr><td align="center" style="padding:28px 0 8px 0;">
   <a href="{url}" target="_blank"><img src="{img}" width="600" alt="{html.escape(b['alt'], quote=True)}" style="display:block;width:600px;max-width:100%;height:auto;border:0;"></a>
 </td></tr>
 <tr><td style="{TXT}">
-<strong>{html.escape(b['titolo'])}</strong> · {html.escape(b['testo'])}
+{testo}
 </td></tr>
 <tr><td align="center" style="padding:14px 0 22px 0;">
   <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
@@ -53,11 +70,12 @@ def main():
     spec = json.loads(Path(sys.argv[1]).read_text())
     data = spec["data"]; out = REPO / "newsletter" / data; out.mkdir(parents=True, exist_ok=True)
     for b in spec["blocchi"]:
-        src = REPO / "assets" / "social" / f"{b['slug']}-post.jpg"
+        src = REPO / "assets" / "social" / f"{b.get('grafica') or b['slug']}-post.jpg"
         Image.open(src).convert("RGB").resize((600, 750), Image.LANCZOS).save(out / b["img"], quality=82, optimize=True)
     corpo = "".join(blocco(data, b) for b in spec["blocchi"])
+    meta = "".join(f'<meta name="kibo:{k}" content="{html.escape(spec[k], quote=True)}">' for k in ("tipo", "sommario") if spec.get(k))
     pagina = f"""<!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(spec['titolo'], quote=False)}</title></head>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{html.escape(spec['titolo'], quote=False)}</title>{meta}</head>
 <body style="margin:0;padding:0;background:#f3f5f6;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3f5f6;"><tr><td align="center" style="padding:24px 12px;">
 <table role="presentation" width="600" cellpadding="0" cellspacing="0" border="0" style="width:600px;max-width:100%;background:#ffffff;">

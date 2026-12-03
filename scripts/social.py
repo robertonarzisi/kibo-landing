@@ -318,6 +318,9 @@ VIAGGI = {
         "cta": "",
     },
     "namibia-fly-drive-2027": {"kicker": "NAMIBIA · FLY & DRIVE 2027", "title": ["La Namibia", "al volante"], "info1": "Kalahari, Sossusvlei, Swakopmund ed Etosha", "info2": "12 giorni, auto compresa · da 3.385 € a persona", "focus_x": 0.5, "focus_y": 0.5, "ribbon": "SI PARTE OGNI GIORNO", "ribbon_style": "evidenza", "cta": ""},
+    # Auguri 2026-27 (newsletter e social del 24/12 e del 31/12): niente landing, foto prese da altre hero
+    "auguri-natale-2026": {"hero": "new-york-inverno-2026-27", "kicker": "DA TUTTI NOI DI KIBO", "title": ["Buon", "Natale"], "info1": "Grazie per i viaggi fatti insieme nel 2026", "info2": "Buone feste a te e a chi viaggia con te", "focus_x": 0.5, "focus_y": 0.5, "velo": "forte", "velo_alto": True, "ribbon": "", "ribbon_style": "evidenza", "cta": ""},
+    "auguri-buon-anno-2027": {"hero": "vietnam-nord-sud-2027", "kicker": "DA TUTTI NOI DI KIBO", "title": ["Buon", "2027"], "info1": "Che sia un anno di partenze", "info2": "Buon anno a te e a chi viaggia con te", "focus_x": 0.55, "focus_y": 0.5, "velo_alto": True, "ribbon": "", "ribbon_style": "evidenza", "cta": ""},
     "thailandia-terra-dei-sorrisi-2027": {"kicker": "THAILANDIA · GUIDA IN ITALIANO", "title": ["La Terra", "dei Sorrisi"], "info1": "Bangkok, Sukhothai, Chiang Rai e Chiang Mai", "info2": "7 giorni · da 1.085 € a persona", "focus_x": 0.38, "focus_y": 0.4, "velo": "forte", "ribbon": "OGNI MERCOLEDÌ E DOMENICA", "ribbon_style": "evidenza", "cta": ""},
     "thailandia-isaan-mekong-2027": {"kicker": "THAILANDIA DEL NORDEST · ISAAN", "title": ["Isaan", "e il Mekong"], "info1": "Da Bangkok a Udon Thani, guida in italiano", "info2": "4 giorni · da 835 € a persona", "focus_x": 0.5, "focus_y": 0.5, "ribbon": "MASSIMO 8 PERSONE", "ribbon_style": "evidenza", "cta": ""},
     "grand-indochina-2027": {"kicker": "LAOS · VIETNAM · CAMBOGIA", "title": ["Grand", "Indochina"], "info1": "Da Luang Prabang ai templi di Angkor", "info2": "13 giorni, guida in italiano · da 1.475 € a persona", "focus_x": 0.4, "focus_y": 0.4, "ribbon": "26 PARTENZE DI DOMENICA", "ribbon_style": "evidenza", "cta": ""},
@@ -461,7 +464,8 @@ def compose(slug, fmt):
             raise SystemExit(f"{slug}: '{campo}' troppo lungo ({len(vg[campo])} > {lim} caratteri): verrebbe tagliato")
     W, H = (1080, 1350) if fmt == "post" else (1080, 1920)
     M = 72
-    hero = Image.open(os.path.join(HERO_DIR, f"{slug}.jpg")).convert("RGB")
+    # "hero": "<altro-slug>" = usa la foto di un altro viaggio (contenuti senza landing, per esempio gli auguri)
+    hero = Image.open(os.path.join(HERO_DIR, f"{vg.get('hero', slug)}.jpg")).convert("RGB")
 
     if fmt == "post":
         canvas = Image.new("RGBA", (W, H))
@@ -478,6 +482,9 @@ def compose(slug, fmt):
         canvas.alpha_composite(gradient_overlay((W, ph), TEAL_NOTTE, 0.55, 255))
         photo_bottom = ph
 
+    if vg.get("velo_alto"):
+        # "velo_alto": True = sfumatura scura in testa, per i cieli molto chiari su cui il logo bianco sparisce
+        canvas.alpha_composite(gradient_overlay((W, 420), TEAL_NOTTE, 0.0, 150, 1.0).transpose(Image.FLIP_TOP_BOTTOM))
     draw = ImageDraw.Draw(canvas)
     draw.rectangle([0, 0, W, 10], fill=BLU)
 
