@@ -1,0 +1,203 @@
+{
+  "_nota": "Dati parametrici del package Travel Compositor 70931267 «West by Southwest in Italiano» (microsito kibotours, rif. esterno 14184, scheda con sola lingua IT), letti via API il 03/12/2026. Modalità «Escorted-», alberghi di categoria turistica. 11 giorni / 10 notti da Los Angeles a San Francisco (2 Los Angeles, 1 Kingman, 1 Page, 1 Moab, 1 Bryce, 1 Las Vegas, 1 Bakersfield, 1 Modesto, 1 San Francisco), 10 colazioni continentali, 1 pranzo e 7 cene, pullman con aria condizionata e guida di lingua italiana, ingressi ai parchi compresi (con il supplemento per i non residenti dei parchi nazionali); trasferimenti aeroportuali con navetta (all'arrivo a Los Angeles navetta gratuita, alla partenza navetta condivisa solo per SFO). Calendario TC: 35 date, cioè ogni lunedì dal 19/04 al 18/10/2027 (27 date, nessun buco) più 8 mercoledì dal 04/08 al 22/09/2027. Quote = prezzi di vendita TC per persona in doppia, armonizzati ±4 % alla mediana ma mai sopra il prezzo TC della data, poi soglia psicologica (prezzi.py, 03/12/2026): tutte le date 2.395,53 → 2.395. Il prezzo TC di questo package segue il cambio euro/dollaro (alla stessa lettura la scheda riassuntiva dava 2.389,87 a persona): da rileggere prima dell'invio. Voli ESCLUSI. Supplemento singola non presente in TC: su richiesta. Newsletter di giovedì 17/12/2026, unico contenuto.",
+  "oggi": "2026-12-03",
+  "cta_url": "mailto:booking@kibotours.com?subject=Richiesta%20quota%20-%20USA%20West%20by%20Southwest%202027",
+  "cta_label": "Richiedi la quota",
+  "contact_url": "https://www.kibotours.com",
+  "viaggio": {
+    "tipo": "catalogo",
+    "trip_id": "USA-2027-WSW11",
+    "nome_commerciale": "West by Southwest: da Los Angeles a San Francisco attraverso i parchi dell'Ovest",
+    "destinazione": "Los Angeles, Joshua Tree, Kingman, Grand Canyon, Page, Monument Valley, Moab, Arches, Capitol Reef, Bryce Canyon, Las Vegas, Death Valley, Yosemite, Monterey, San Francisco",
+    "notti": 10,
+    "partenze": [
+      {
+        "data": "2027-04-19",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-04-26",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-05-03",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-05-10",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-05-17",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-05-24",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-05-31",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-06-07",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-06-14",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-06-21",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-06-28",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-07-05",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-07-12",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-07-19",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-07-26",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-02",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-04",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-09",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-11",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-16",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-18",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-23",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-25",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-08-30",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-01",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-06",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-08",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-13",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-15",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-20",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-22",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-09-27",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-10-04",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-10-11",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      },
+      {
+        "data": "2027-10-18",
+        "prezzo": 2395,
+        "prezzo_listino": 2395.53
+      }
+    ],
+    "partenze_note": "35 partenze: ogni lunedì dal 19 aprile al 18 ottobre 2027 e, dal 4 agosto al 22 settembre, anche il mercoledì",
+    "supplemento_singola": null,
+    "fonte": {
+      "sistema": "travelcompositor",
+      "package_id": 70931267,
+      "external_reference": "14184",
+      "aggiornato": "2026-12-03"
+    },
+    "date_testo": "ogni lunedì, apr – ott 2027; anche il mercoledì dal 4 agosto al 22 settembre",
+    "landing_status": "pronta_per_verifica",
+    "quota_da": 2395,
+    "tc_package_id": 70931267
+  }
+}

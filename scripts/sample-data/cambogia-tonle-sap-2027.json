@@ -1,0 +1,248 @@
+{
+  "_nota": "Dati parametrici del package Travel Compositor 70931906 «Tonle Sap Full Loop – Siem Reap Hub» (microsito kibotours, rif. esterno 18974, scheda con sola lingua IT), letti via API il 03/12/2026. Categoria Classic (modalityName «Classic Hotels-»). 9 giorni / 8 notti da Siem Reap a Siem Reap, il giro completo del lago Tonle Sap (1 Siem Reap, 1 Battambang, 1 Pursat, 1 Farmhouse Resort a Kompong Chhnang, 1 Phnom Penh, 3 Siem Reap), 8 colazioni, 7 pranzi, 2 cene; tour di gruppo con guida locale in lingua italiana, trasferimenti aeroportuali con il solo autista. Calendario TC: 47 date, ogni lunedì dal 07/12/2026 al 25/10/2027, nessun buco; alla data della newsletter (22/12/2026) ne restano 44 (il 28/12/2026 e i 43 lunedì dal 04/01 al 25/10/2027). Quote = prezzi di vendita TC per persona in doppia, armonizzati ±4 % alla mediana ma mai sopra il prezzo TC della data, poi soglia psicologica (prezzi.py, 03/12/2026): 1.748,72 → 1.745 per 45 date (07/12 e 14/12/2026 e dal 04/01 al 25/10/2027); 21/12/2026 1.925,17 → 1.925; 28/12/2026 1.964,11 → 1.935. Voli internazionali e interni ESCLUSI; guida a bordo nei trasferimenti aeroportuali con supplemento opzionale (importo non presente in TC). Supplemento singola non presente in TC: su richiesta. Il campo «oggi» è il 03/12/2026: prima della pubblicazione del 22/12 la pagina va rigenerata con la data aggiornata, altrimenti il listino conta ancora le tre partenze già passate (07, 14 e 21/12/2026) e mostra per dicembre la quota di quelle date. Newsletter di martedì 22/12/2026, unico contenuto. Integrazione del 03/12/2026: dal listino pubblico sono state tolte le tre partenze del 7, 14 e 21 dicembre 2026, che alla data della newsletter (22/12) sono già passate; restano 44 date, dal 28/12/2026 al 25/10/2027.",
+  "oggi": "2026-12-03",
+  "cta_url": "mailto:booking@kibotours.com?subject=Richiesta%20quota%20-%20Cambogia%20Il%20giro%20del%20Tonle%20Sap%202027",
+  "cta_label": "Richiedi la quota",
+  "contact_url": "https://www.kibotours.com",
+  "viaggio": {
+    "tipo": "catalogo",
+    "trip_id": "CAM-2027-TS9",
+    "nome_commerciale": "Cambogia, il giro del Tonle Sap: Battambang, Phnom Penh e i templi di Angkor",
+    "destinazione": "Siem Reap, Banteay Chhmar, Battambang, Pursat, Kompong Chhnang, Oudong, Phnom Penh, Sambor Prei Kuk, Angkor",
+    "notti": 8,
+    "partenze": [
+      {
+        "data": "2026-12-28",
+        "prezzo": 1935,
+        "prezzo_listino": 1964.11
+      },
+      {
+        "data": "2027-01-04",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-01-11",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-01-18",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-01-25",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-02-01",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-02-08",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-02-15",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-02-22",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-03-01",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-03-08",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-03-15",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-03-22",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-03-29",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-04-05",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-04-12",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-04-19",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-04-26",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-05-03",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-05-10",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-05-17",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-05-24",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-05-31",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-06-07",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-06-14",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-06-21",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-06-28",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-07-05",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-07-12",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-07-19",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-07-26",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-08-02",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-08-09",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-08-16",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-08-23",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-08-30",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-09-06",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-09-13",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-09-20",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-09-27",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-10-04",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-10-11",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-10-18",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      },
+      {
+        "data": "2027-10-25",
+        "prezzo": 1745,
+        "prezzo_listino": 1748.72
+      }
+    ],
+    "partenze_note": "ogni lunedì, fino al 25 ottobre 2027",
+    "supplemento_singola": null,
+    "fonte": {
+      "sistema": "travelcompositor",
+      "package_id": 70931906,
+      "external_reference": "18974",
+      "aggiornato": "2026-12-03"
+    },
+    "date_testo": "ogni lunedì, dic 2026 – ott 2027",
+    "landing_status": "pronta_per_verifica",
+    "quota_da": 1745,
+    "tc_package_id": 70931906
+  }
+}
