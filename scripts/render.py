@@ -353,7 +353,11 @@ def build_catalogo(dati, contenuto, oggi, warnings):
          "alberghi scelta. Disponibilità e quota definitiva vengono confermate per "
          "iscritto al momento della richiesta, prima di qualsiasi impegno.")
     cambio = vg.get("cambio") or {}
-    if cambio.get("valuta") and cambio.get("tasso") and cambio.get("data"):
+    if cambio.get("testo"):
+        # formula propria del viaggio (24/12/2026, Canada: cambio con il 2 % per i costi di
+        # transazione e adeguamento fino a 21 giorni dalla partenza): sostituisce quella standard
+        cond("Cambio valutario", cambio["testo"])
+    elif cambio.get("valuta") and cambio.get("tasso") and cambio.get("data"):
         toll = cambio.get("tolleranza_pct", 5)
         cond("Cambio valutario",
              f"I servizi a terra di questo viaggio sono in {cambio['valuta']}. Le quote sono "

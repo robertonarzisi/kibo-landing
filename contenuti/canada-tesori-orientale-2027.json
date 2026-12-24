@@ -1,0 +1,116 @@
+{
+  "_stato": "BOZZA del 24/12/2026 — pronta_per_verifica (noindex); contenuto proposto per la newsletter di giovedì 07/01/2027 (un solo contenuto per newsletter). Testo in voce Kibo riscritto dal programma 2027 del corrispondente canadese (nome, programma originale e costi solo nel repo privato kibo-catalogo, mai in pagina). Tour in pullman con accompagnatore di lingua italiana, partenze garantite, massimo 36 persone. Quote di vendita in euro calcolate in kibo-catalogo (scripts/prezzi.py) al cambio BCE del 23/12/2026 con il 2 % per i costi di transazione (regola di Roberto del 24/12/2026: adeguamento per variazioni oltre il 5 % fino a 21 giorni dalla partenza). Pagamenti e penali: rimando alle condizioni generali (regola del 13/11/2026). Foto hero: lo skyline di Toronto con la CN Tower dalle isole del lago Ontario, foto di destinazione Travel Compositor (uso libero). In attesa dell'approvazione di Roberto. Da chiarire col corrispondente: il tariffario dichiara 7 partenze e ne elenca 6 (la settima va aggiunta quando arriva); lingua della guida locale di Montréal non indicata.",
+  "slug": "canada-tesori-orientale-2027",
+  "area": "americhe",
+  "titolo": "Tesori del Canada orientale: da Toronto a Montréal",
+  "eyebrow": "Canada · Ontario e Québec · 7 giorni con accompagnatore in italiano",
+  "strillo": "Toronto, le cascate del Niagara, le Mille Isole, Ottawa, Québec City e Montréal: l'Est del Canada in sette giorni, in pullman con accompagnatore di lingua italiana e l'ultima tratta in treno. Sei partenze garantite nell'estate 2027.",
+  "intro_titolo": "L'Est del Canada, dall'Ontario al Québec francofono",
+  "intro": [
+    "Una settimana per le città e i paesaggi che hanno fatto la storia del Canada. Si parte da Toronto, con la giornata alle cascate del Niagara: l'escursione in barca arriva ai piedi delle Horseshoe Falls, e sulla via del ritorno ci si ferma a Niagara-on-the-Lake.",
+    "Poi verso est lungo il lago Ontario: Kingston, la minicrociera tra le Mille Isole e Ottawa, la capitale, con il Rideau Canal e la collina del Parlamento. Si entra quindi nel Québec francofono: due notti a Québec City, l'unica città fortificata del Nord America, e l'ultima tratta in treno fino a Montréal, in classe business.",
+    "Si viaggia in pullman con un accompagnatore di lingua italiana da Toronto a Québec City, in gruppi di massimo 36 persone; a Montréal il giro della città è con una guida locale. Gli alberghi sono 3-4 stelle in centro; nella quota ci sono tutte le colazioni e tre pranzi."
+  ],
+  "durata_label": "7 giorni / 6 notti in Canada",
+  "fatti_extra": [
+    {
+      "etichetta": "Formula",
+      "valore": "tour di gruppo in pullman; ultima tratta in treno da Québec City a Montréal"
+    },
+    {
+      "etichetta": "Guida",
+      "valore": "accompagnatore di lingua italiana da Toronto a Québec City"
+    },
+    {
+      "etichetta": "Notti",
+      "valore": "2 a Toronto, 1 a Ottawa, 2 a Québec City, 1 a Montréal"
+    },
+    {
+      "etichetta": "Pasti",
+      "valore": "6 colazioni e 3 pranzi"
+    }
+  ],
+  "giorni": [
+    {
+      "giorno": "1",
+      "titolo": "Arrivo a Toronto",
+      "testo": "Arrivo all'aeroporto di Toronto e trasferimento libero in hotel, in centro città, dove vi accoglie l'accompagnatore. Resto della giornata a disposizione."
+    },
+    {
+      "giorno": "2",
+      "titolo": "Toronto e le cascate del Niagara",
+      "testo": "Giro orientativo di Toronto, poi partenza per le cascate del Niagara. Nel pomeriggio escursione in barca fino ai piedi delle Horseshoe Falls, la cascata a ferro di cavallo. Sulla via del ritorno sosta a Niagara-on-the-Lake. Serata libera a Toronto. Colazione e pranzo inclusi."
+    },
+    {
+      "giorno": "3",
+      "titolo": "Toronto – Kingston – Mille Isole – Ottawa",
+      "testo": "Verso est lungo la riva del lago Ontario fino a Kingston, antica capitale dell'Upper Canada: breve giro della città e minicrociera di un'ora tra le Mille Isole. Si prosegue attraverso la regione di Gananoque fino a Ottawa. Colazione e pranzo inclusi."
+    },
+    {
+      "giorno": "4",
+      "titolo": "Ottawa – Québec",
+      "testo": "Giro panoramico della capitale: il Rideau Canal, la collina del Parlamento, i giardini pubblici, il Byward Market. Sosta per il pranzo (libero) lungo il percorso, poi ingresso nella provincia francofona del Québec e arrivo a Québec City. Colazione inclusa."
+    },
+    {
+      "giorno": "5",
+      "titolo": "Québec City",
+      "testo": "Giro guidato dell'unica città fortificata del Nord America: le porte delle mura, la Città Bassa, la Cittadella, il parco dei Campi di Battaglia. Pomeriggio e serata liberi, tra bistrot e ristoranti della città vecchia. Colazione e pranzo inclusi."
+    },
+    {
+      "giorno": "6",
+      "titolo": "Québec – Montréal in treno",
+      "testo": "Trasferimento alla stazione e treno VIA Rail per Montréal, in classe business, con colazione a bordo. L'accompagnatore saluta il gruppo alla stazione di Québec; a Montréal una guida locale vi accoglie per il giro orientativo della città in pullman, che termina in hotel."
+    },
+    {
+      "giorno": "7",
+      "titolo": "Partenza da Montréal",
+      "testo": "Colazione in hotel e trasferimento libero in aeroporto. Fine dei servizi."
+    }
+  ],
+  "incluso": [
+    "6 notti in hotel 3-4 stelle, in centro città",
+    "6 colazioni e 3 pranzi",
+    "Accompagnatore di lingua italiana da Toronto a Québec; a Montréal guida locale",
+    "Giri orientativi di Toronto, Kingston, Ottawa, Québec e Montréal",
+    "Cascate del Niagara con escursione in barca e sosta a Niagara-on-the-Lake",
+    "Crociera alle Mille Isole",
+    "Treno VIA Rail Québec–Montréal in classe business, con i trasferimenti da e per le stazioni",
+    "Pullman con autista per tutto il percorso",
+    "Ingressi ai parchi previsti dal programma",
+    "Tasse locali"
+  ],
+  "non_incluso": [
+    "Voli dall'Italia e tasse aeroportuali: li quotiamo insieme al viaggio",
+    "Trasferimenti da e per l'aeroporto (disponibili su richiesta, a supplemento)",
+    "Pasti non indicati e bevande",
+    "Attività facoltative, da pagare sul posto all'accompagnatore: giro in elicottero sulle cascate del Niagara",
+    "Mance ad accompagnatore e autista (indicativamente 5-6 dollari canadesi a persona al giorno per ciascuno)",
+    "Autorizzazione di viaggio eTA, assicurazione e spese personali"
+  ],
+  "sistemazione_titolo": "Gli alberghi",
+  "sistemazione": [
+    "Alberghi 3-4 stelle, in centro città: Toronto, Courtyard by Marriott Toronto Downtown (2 notti); Ottawa, Lord Elgin (1 notte); Québec City, Hotel Château Laurier (2 notti); Montréal, Hyatt Place Montreal Downtown (1 notte).",
+    "Gli alberghi indicati possono essere sostituiti con altri di pari categoria: l'elenco definitivo viene confermato 30 giorni prima della partenza. Le camere triple e quadruple hanno due letti matrimoniali da condividere."
+  ],
+  "voli_testo": "La quota comprende i servizi a terra da Toronto a Montréal, non i voli dall'Italia: li quotiamo insieme al viaggio per la partenza che scegliete, con arrivo a Toronto il giorno 1 e ritorno da Montréal il giorno 7. I trasferimenti tra aeroporto e albergo non sono compresi: se li volete, li quotiamo insieme ai voli.",
+  "documenti_testo": "Per i cittadini italiani: passaporto valido e autorizzazione di viaggio elettronica (eTA), da richiedere online prima della partenza e non compresa nella quota. Le condizioni di ingresso in Canada le verifichiamo alla prenotazione e ve le confermiamo per iscritto.",
+  "condizioni_extra": [
+    {
+      "titolo": "Partenze 2027",
+      "testo": "Sei partenze di domenica: 27 giugno, 18 luglio, 1, 8 e 15 agosto, 5 settembre 2027. La data è il giorno di arrivo a Toronto; il tour finisce a Montréal il settimo giorno. Le partenze sono garantite e il gruppo è di massimo 36 persone."
+    },
+    {
+      "titolo": "Camere e bambini",
+      "testo": "La quota è a persona e dipende dalla camera: doppia, tripla o quadrupla; il supplemento singola è indicato nel listino. Le camere triple e quadruple hanno due letti matrimoniali da condividere. I bambini fino a 11 anni in camera con due adulti hanno una quota ridotta, anche questa nel listino."
+    },
+    {
+      "titolo": "Attività facoltative e mance",
+      "testo": "Le attività facoltative indicate nel programma si prenotano e si pagano sul posto all'accompagnatore. Le mance per accompagnatore e autista non sono comprese: l'uso locale è di 5-6 dollari canadesi a persona al giorno per ciascuno."
+    },
+    {
+      "titolo": "Pagamenti e penali applicate in caso di cancellazione",
+      "testo": "Per acconto, saldo e penali di cancellazione valgono le condizioni generali di vendita di Kibo, pubblicate su www.kibotours.com/condizioni-generali-di-vendita/."
+    }
+  ],
+  "meta_description": "Canada dell'Est con Kibo in 7 giorni: Toronto, cascate del Niagara, Mille Isole, Ottawa, Québec City e Montréal, in pullman con accompagnatore di lingua italiana e treno finale. Sei partenze garantite nell'estate 2027, voli esclusi."
+}

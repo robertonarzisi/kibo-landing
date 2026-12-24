@@ -1,0 +1,84 @@
+{
+  "_nota": "Dati parametrici del tour «Tesori del Canada orientale: da Toronto a Montréal» 2027 (7 giorni / 6 notti, pullman con accompagnatore di lingua italiana, partenze garantite, massimo 36 persone), costruiti il 24/12/2026 dal tariffario 2027 del corrispondente canadese, che sta nel repo privato kibo-catalogo: nome del corrispondente e costi restano FUORI da questo repo. Qui solo le quote di vendita in euro, uscite da kibo-catalogo/scripts/prezzi.py (soglia psicologica) al cambio BCE del 23/12/2026 (1 EUR = 1,5356 CAD) con il 2 % per i costi di transazione (regola di Roberto del 24/12/2026). Stessa quota per tutte le partenze. Voli dall'Italia e trasferimenti aeroportuali esclusi. Pagamenti e penali: condizioni generali Kibo.",
+  "oggi": "2026-12-24",
+  "cta_url": "mailto:booking@kibotours.com?subject=Richiesta%20quota%20-%20Tesori%20del%20Canada%20orientale%202027",
+  "cta_label": "Richiedi la quota",
+  "contact_url": "https://www.kibotours.com",
+  "viaggio": {
+    "tipo": "catalogo",
+    "trip_id": "CAN-2027-TCO7",
+    "nome_commerciale": "Tesori del Canada orientale: da Toronto a Montréal",
+    "destinazione": "Toronto, Ottawa, Québec City, Montréal",
+    "notti": 6,
+    "quota_da": 1885,
+    "landing_status": "pronta_per_verifica",
+    "supplemento_singola": 700,
+    "opzioni": [
+      {
+        "nome": "Quota in camera doppia",
+        "unita": "a persona",
+        "prezzo": 1885
+      },
+      {
+        "nome": "Quota in camera tripla",
+        "unita": "a persona, due letti matrimoniali",
+        "prezzo": 1695
+      },
+      {
+        "nome": "Quota in camera quadrupla",
+        "unita": "a persona, due letti matrimoniali",
+        "prezzo": 1595
+      },
+      {
+        "nome": "Bambino fino a 11 anni",
+        "unita": "in camera con due adulti",
+        "prezzo": 925
+      }
+    ],
+    "partenze_note": "6 partenze garantite nell'estate 2027, di domenica, gruppo di massimo 36 persone",
+    "date_testo": "6 partenze, giugno – settembre 2027",
+    "cambio": {
+      "valuta": "dollari canadesi",
+      "tasso": 1.5055,
+      "data": "2026-12-23",
+      "testo": "I servizi a terra di questo viaggio sono in dollari canadesi. Le quote sono calcolate al cambio di 1 EUR = 1,5055 CAD: è il cambio BCE del 23 dicembre 2026 (1,5356) comprensivo del 2 % per i costi di transazione valutaria. Se il cambio varia di oltre il 5 %, la quota può essere adeguata fino a 21 giorni prima della partenza."
+    },
+    "fonte": {
+      "sistema": "kibo-catalogo",
+      "documento": "programma e tariffario 2027 del corrispondente canadese (tour in pullman in italiano)",
+      "aggiornato": "2026-12-24"
+    },
+    "partenze": [
+      {
+        "data": "2027-06-27",
+        "prezzo": 1885,
+        "nota": "arrivo a Toronto di domenica, fine del tour a Montréal il 3 luglio"
+      },
+      {
+        "data": "2027-07-18",
+        "prezzo": 1885,
+        "nota": "arrivo a Toronto di domenica, fine del tour a Montréal il 24 luglio"
+      },
+      {
+        "data": "2027-08-01",
+        "prezzo": 1885,
+        "nota": "arrivo a Toronto di domenica, fine del tour a Montréal il 7 agosto"
+      },
+      {
+        "data": "2027-08-08",
+        "prezzo": 1885,
+        "nota": "arrivo a Toronto di domenica, fine del tour a Montréal il 14 agosto"
+      },
+      {
+        "data": "2027-08-15",
+        "prezzo": 1885,
+        "nota": "arrivo a Toronto di domenica, fine del tour a Montréal il 21 agosto"
+      },
+      {
+        "data": "2027-09-05",
+        "prezzo": 1885,
+        "nota": "arrivo a Toronto di domenica, fine del tour a Montréal l'11 settembre"
+      }
+    ]
+  }
+}

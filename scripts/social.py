@@ -332,6 +332,8 @@ VIAGGI = {
     "giappone-cuore-tokyo-kyoto-2027": {"kicker": "GIAPPONE · GUIDA IN ITALIANO", "title": ["Il cuore", "del Giappone"], "info1": "Tokyo e Kyoto, Shinkansen e bagaglio spedito", "info2": "7 giorni · da 1.635 € a persona", "focus_x": 0.55, "focus_y": 0.5, "ribbon": "SI PARTE ANCHE IN DUE", "ribbon_style": "evidenza", "cta": ""},
     "laos-vietnam-classic-2027": {"kicker": "LAOS · VIETNAM · GUIDA IN ITALIANO", "title": ["Laos", "e Vietnam"], "info1": "Da Luang Prabang a Saigon, crociera ad Halong", "info2": "11 giorni · da 1.115 € a persona", "focus_x": 0.3, "focus_y": 0.6, "ribbon": "26 PARTENZE DI DOMENICA", "ribbon_style": "evidenza", "cta": ""},
     "sudafrica-great-trek-2027": {"kicker": "SUDAFRICA · NAMIBIA · BOTSWANA · 2027", "title": ["Great Trek", "in campo mobile"], "info1": "Da Città del Capo alle Cascate Vittoria", "info2": "20 giorni, 15 notti in tenda · da 2.935 € a persona", "focus_x": 0.6, "focus_y": 0.95, "ribbon": "6 PARTENZE GARANTITE", "ribbon_style": "evidenza", "cta": ""},
+    "canada-selvaggio-west-2027": {"kicker": "CANADA · ACCOMPAGNATORE IN ITALIANO", "title": ["Canada,", "Selvaggio West"], "info1": "Da Calgary a Vancouver tra Rocciose e Pacifico", "info2": "10 giorni · da 3.435 € a persona", "focus_x": 0.0, "focus_y": 0.6, "hero_post": "canada-selvaggio-west-2027-post", "focus_y_post": 1.0, "velo": "forte", "ribbon": "6 PARTENZE GARANTITE", "ribbon_style": "evidenza", "cta": ""},
+    "canada-tesori-orientale-2027": {"kicker": "CANADA · ACCOMPAGNATORE IN ITALIANO", "title": ["Tesori del", "Canada orientale"], "info1": "Toronto, Niagara, Ottawa, Québec e Montréal", "info2": "7 giorni · da 1.885 € a persona", "focus_x": 0.36, "focus_y": 0.4, "velo": "forte", "ribbon": "6 PARTENZE GARANTITE", "ribbon_style": "evidenza", "cta": ""},
     "vietnam-2027-03": {
         "kicker": "PARTENZA DI GRUPPO · 5–22 MARZO 2027",
         "title": ["Vietnam", "autentico"],
@@ -474,7 +476,13 @@ def compose(slug, fmt):
 
     if fmt == "post":
         canvas = Image.new("RGBA", (W, H))
-        canvas.paste(crop_cover(hero, W, H, focus_x=vg.get("focus_x", 0.5)).convert("RGBA"), (0, 0))
+        # "hero_post": "<nome file senza .jpg>" = foto usata SOLO per il post, quando nel 4:5 il soggetto finirebbe sotto i testi
+        # (24/12/2026, canoe del lago Louise: versione con più acqua in basso); "focus_y_post" ne sceglie il taglio verticale.
+        if vg.get("hero_post"):
+            hero_p = Image.open(os.path.join(HERO_DIR, f"{vg['hero_post']}.jpg")).convert("RGB")
+            canvas.paste(crop_cover(hero_p, W, H, focus_y=vg.get("focus_y_post", 0.55), focus_x=vg.get("focus_x", 0.5)).convert("RGBA"), (0, 0))
+        else:
+            canvas.paste(crop_cover(hero, W, H, focus_x=vg.get("focus_x", 0.5)).convert("RGBA"), (0, 0))
         # "velo": "forte" = sfumatura che parte prima e sale più in fretta: per le foto con molto dettaglio
         # dietro ai testi (mosaici, folle, fogliame). Senza la chiave resta il velo di sempre.
         y0, esp = (0.24, 0.85) if vg.get("velo") == "forte" else (0.30, 1.25)

@@ -1,0 +1,131 @@
+{
+  "_stato": "BOZZA del 24/12/2026 — pronta_per_verifica (noindex); contenuto proposto per la newsletter di martedì 05/01/2027 (un solo contenuto per newsletter). Testo in voce Kibo riscritto dal programma 2027 del corrispondente canadese (nome, programma originale e costi solo nel repo privato kibo-catalogo, mai in pagina). Tour in pullman con accompagnatore di lingua italiana, partenze garantite, massimo 36 persone. Quote di vendita in euro calcolate in kibo-catalogo (scripts/prezzi.py) al cambio BCE del 23/12/2026 con il 2 % per i costi di transazione (regola di Roberto del 24/12/2026: adeguamento per variazioni oltre il 5 % fino a 21 giorni dalla partenza). Pagamenti e penali: rimando alle condizioni generali (regola del 13/11/2026). Foto hero: le canoe rosse sul lago Louise, foto di destinazione Travel Compositor (uso libero). In attesa dell'approvazione di Roberto. ",
+  "slug": "canada-selvaggio-west-2027",
+  "area": "americhe",
+  "titolo": "Canada: il Selvaggio West, da Calgary a Vancouver",
+  "eyebrow": "Canada · Montagne Rocciose e Pacifico · 10 giorni con accompagnatore in italiano",
+  "strillo": "Da Calgary a Vancouver attraverso le Montagne Rocciose: Banff e il lago Louise, l'Icefields Parkway fino a Jasper, poi Whistler, l'isola di Vancouver con Victoria e infine la città sull'oceano. Dieci giorni in pullman con accompagnatore di lingua italiana, sei partenze garantite nell'estate 2027.",
+  "intro_titolo": "Le Rocciose e la costa del Pacifico in un solo viaggio",
+  "intro": [
+    "Il viaggio comincia a Calgary e punta subito a ovest, verso le Montagne Rocciose. Due notti a Banff, nel parco nazionale più antico del Canada, con la visita a un ranch e una giornata libera; poi il lago Louise e l'Icefields Parkway, la strada dei ghiacciai, dove si sale sull'Ice Explorer per percorrere il ghiacciaio Athabasca. La sera si arriva a Jasper.",
+    "Da lì il percorso scende nella Columbia Britannica: Kamloops, le terre dei ranch dell'interno, le montagne della costa a Whistler e la Sea-to-Sky Highway fino al traghetto per l'isola di Vancouver. A Victoria si visitano il porto interno e i Giardini Butchart, poi si torna sulla terraferma per due notti a Vancouver, tra Stanley Park, Gastown e il ponte sospeso di Capilano.",
+    "Si viaggia in pullman con un accompagnatore di lingua italiana da Calgary a Vancouver, in gruppi di massimo 36 persone. Gli alberghi sono 3-4 stelle in centro città; nella quota ci sono tutte le colazioni, un pranzo e tre cene."
+  ],
+  "durata_label": "10 giorni / 9 notti in Canada",
+  "fatti_extra": [
+    {
+      "etichetta": "Formula",
+      "valore": "tour di gruppo in pullman con accompagnatore"
+    },
+    {
+      "etichetta": "Guida",
+      "valore": "accompagnatore di lingua italiana da Calgary a Vancouver"
+    },
+    {
+      "etichetta": "Notti",
+      "valore": "1 a Calgary, 2 a Banff, 1 a Jasper, 1 a Kamloops, 1 a Whistler, 1 a Victoria, 2 a Vancouver"
+    },
+    {
+      "etichetta": "Pasti",
+      "valore": "9 colazioni, 1 pranzo e 3 cene"
+    }
+  ],
+  "giorni": [
+    {
+      "giorno": "1",
+      "titolo": "Arrivo a Calgary",
+      "testo": "Arrivo all'aeroporto di Calgary e trasferimento libero in hotel, in centro città, dove vi accoglie l'accompagnatore. Resto della giornata a disposizione."
+    },
+    {
+      "giorno": "2",
+      "titolo": "Calgary – Banff",
+      "testo": "Giro di Calgary, poi verso ovest lungo la Trans-Canada Highway, tra le colline che annunciano le Montagne Rocciose, fino al Parco Nazionale di Banff. Giro della cittadina e sistemazione in hotel; a seguire visita a un ranch, con giro in calesse e pranzo al barbecue. Resto del pomeriggio libero. Colazione e pranzo inclusi."
+    },
+    {
+      "giorno": "3",
+      "titolo": "Parco Nazionale di Banff",
+      "testo": "Giornata libera a Banff e nei dintorni: il parco, nato nel 1885 attorno alle sorgenti termali, è il più antico del Canada. Facoltativi, da prenotare sul posto: il giro in elicottero sulle Rocciose o la funivia della Sulphur Mountain. In serata cena con il gruppo. Colazione e cena incluse."
+    },
+    {
+      "giorno": "4",
+      "titolo": "Banff – Lake Louise – Icefields Parkway – Jasper",
+      "testo": "Una delle giornate più attese del viaggio. Sosta al lago Louise, poi verso nord lungo l'Icefields Parkway, tra catene montuose e ghiacciai. Al Columbia Icefield si sale sull'Ice Explorer, il mezzo speciale che percorre il ghiacciaio Athabasca. Arrivo a Jasper e resto della giornata libero. Colazione inclusa."
+    },
+    {
+      "giorno": "5",
+      "titolo": "Jasper – Kamloops",
+      "testo": "Si lascia Jasper e si entra nella Columbia Britannica, seguendo il fiume Thompson attraverso le Shuswap Highlands fino a Kamloops. Colazione e cena a buffet incluse."
+    },
+    {
+      "giorno": "6",
+      "titolo": "Kamloops – Whistler",
+      "testo": "Il paesaggio cambia: dalle terre dei ranch dell'interno alle montagne della costa. Arrivo a Whistler, uno dei villaggi di montagna più noti del Canada, e resto della giornata libero. Colazione inclusa."
+    },
+    {
+      "giorno": "7",
+      "titolo": "Whistler – Victoria",
+      "testo": "Si scende verso l'oceano lungo la Sea-to-Sky Highway fino a Horseshoe Bay, dove ci si imbarca sul traghetto che attraversa lo Stretto di Georgia fino all'isola di Vancouver. Giro di Victoria, capoluogo della provincia, con gli edifici dell'Ottocento e il porto interno. Tempo libero; facoltativa l'uscita in gommone per l'avvistamento delle balene. Colazione inclusa."
+    },
+    {
+      "giorno": "8",
+      "titolo": "Victoria – Vancouver",
+      "testo": "Visita ai Giardini Butchart, poi traghetto tra le isole del Golfo fino alla terraferma e arrivo a Vancouver. Sistemazione in hotel e resto della giornata libero. Colazione inclusa."
+    },
+    {
+      "giorno": "9",
+      "titolo": "Vancouver",
+      "testo": "Giro della città: Stanley Park, English Bay, Gastown, Chinatown. Ultima tappa il Capilano Suspension Bridge Park, con il ponte sospeso sopra la valle e la foresta. In serata cena di arrivederci in un ristorante vicino all'hotel. Colazione e cena incluse."
+    },
+    {
+      "giorno": "10",
+      "titolo": "Partenza da Vancouver",
+      "testo": "Tempo libero per gli ultimi acquisti e trasferimento libero in aeroporto. Colazione inclusa. Fine dei servizi."
+    }
+  ],
+  "incluso": [
+    "9 notti in hotel 3-4 stelle, in centro città",
+    "9 colazioni, 1 pranzo e 3 cene",
+    "Accompagnatore di lingua italiana da Calgary a Vancouver",
+    "Giri di Calgary, Banff, Victoria e Vancouver",
+    "Ice Explorer sul ghiacciaio Athabasca e sosta al lago Louise",
+    "Ingresso ai Giardini Butchart e al Capilano Suspension Bridge Park",
+    "Traghetti Horseshoe Bay–Nanaimo e Swartz Bay–Tsawwassen",
+    "Pullman con autista per tutto il percorso",
+    "Ingressi ai parchi previsti dal programma",
+    "Tasse locali"
+  ],
+  "non_incluso": [
+    "Voli dall'Italia e tasse aeroportuali: li quotiamo insieme al viaggio",
+    "Trasferimenti da e per l'aeroporto (disponibili su richiesta, a supplemento)",
+    "Pasti non indicati e bevande",
+    "Attività facoltative, da pagare sul posto all'accompagnatore: giro in elicottero o funivia a Banff, uscita per l'avvistamento delle balene a Victoria",
+    "Mance ad accompagnatore e autista (indicativamente 5-6 dollari canadesi a persona al giorno per ciascuno)",
+    "Autorizzazione di viaggio eTA, assicurazione e spese personali"
+  ],
+  "sistemazione_titolo": "Gli alberghi",
+  "sistemazione": [
+    "Alberghi 3-4 stelle, in centro città: Calgary, Residence Inn by Marriott Calgary Downtown / Beltline District o Element by Westin Calgary Downtown (1 notte); Banff, Banff Ptarmigan Inn (2 notti); Jasper, Tonquin Inn (1 notte); Kamloops, Coast Kamloops (1 notte); Whistler, Listel Whistler (1 notte); Victoria, Best Western Plus Carlton Plaza (1 notte); Vancouver, Sheraton Vancouver Wall Centre Hotel (2 notti).",
+    "Gli alberghi indicati possono essere sostituiti con altri di pari categoria: l'elenco definitivo viene confermato 30 giorni prima della partenza. Le camere triple e quadruple hanno due letti matrimoniali da condividere."
+  ],
+  "voli_testo": "La quota comprende i servizi a terra da Calgary a Vancouver, non i voli dall'Italia: li quotiamo insieme al viaggio per la partenza che scegliete, con arrivo a Calgary il giorno 1 e ritorno da Vancouver il giorno 10. I trasferimenti tra aeroporto e albergo non sono compresi: se li volete, li quotiamo insieme ai voli.",
+  "documenti_testo": "Per i cittadini italiani: passaporto valido e autorizzazione di viaggio elettronica (eTA), da richiedere online prima della partenza e non compresa nella quota. Le condizioni di ingresso in Canada le verifichiamo alla prenotazione e ve le confermiamo per iscritto.",
+  "condizioni_extra": [
+    {
+      "titolo": "Partenze 2027",
+      "testo": "Sei partenze di sabato: 3 e 24 luglio, 7, 14 e 21 agosto, 4 settembre 2027. La data è il giorno di arrivo a Calgary; il tour finisce a Vancouver il decimo giorno. Le partenze sono garantite e il gruppo è di massimo 36 persone."
+    },
+    {
+      "titolo": "Camere e bambini",
+      "testo": "La quota è a persona e dipende dalla camera: doppia, tripla o quadrupla; il supplemento singola è indicato nel listino. Le camere triple e quadruple hanno due letti matrimoniali da condividere. I bambini fino a 11 anni in camera con due adulti hanno una quota ridotta, anche questa nel listino."
+    },
+    {
+      "titolo": "Attività facoltative e mance",
+      "testo": "Le attività facoltative indicate nel programma si prenotano e si pagano sul posto all'accompagnatore. Le mance per accompagnatore e autista non sono comprese: l'uso locale è di 5-6 dollari canadesi a persona al giorno per ciascuno."
+    },
+    {
+      "titolo": "Pagamenti e penali applicate in caso di cancellazione",
+      "testo": "Per acconto, saldo e penali di cancellazione valgono le condizioni generali di vendita di Kibo, pubblicate su www.kibotours.com/condizioni-generali-di-vendita/."
+    }
+  ],
+  "meta_description": "Canada dell'Ovest con Kibo in 10 giorni: Calgary, Banff, lago Louise, Icefields Parkway, Jasper, Whistler, Victoria e Vancouver in pullman, con accompagnatore di lingua italiana. Sei partenze garantite nell'estate 2027, voli esclusi."
+}
