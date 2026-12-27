@@ -6,6 +6,7 @@
 
 - [Bali Round Trip: il giro dell'isola in sei giorni](https://go.kibotours.com/viaggi/bali-round-trip-2027/): 6 giorni / 5 notti a Bali, aprile 2027 – ottobre 2027, da € 655 a persona
 - [Cambogia classica: Phnom Penh, Angkor e il lago Tonle Sap](https://go.kibotours.com/viaggi/cambogia-classica-2027/): 8 giorni / 7 notti in Cambogia, date libere, ott 2026 – ott 2027, da € 1.115 a persona
+- [Cambogia, il giro del Tonle Sap: Battambang, Phnom Penh e i templi di Angkor](https://go.kibotours.com/viaggi/cambogia-tonle-sap-2027/): 9 giorni / 8 notti, da Siem Reap a Siem Reap, dicembre 2026 – ottobre 2027, da € 1.745 a persona
 - [Canada: il Selvaggio West, da Calgary a Vancouver](https://go.kibotours.com/viaggi/canada-selvaggio-west-2027/): 10 giorni / 9 notti in Canada, luglio 2027 – settembre 2027, da € 3.715 a persona
 - [Tesori del Canada orientale: da Toronto a Montréal](https://go.kibotours.com/viaggi/canada-tesori-orientale-2027/): 7 giorni / 6 notti in Canada, giugno 2027 – settembre 2027, da € 2.035 a persona
 - [Cina con Guilin: Pechino, Xi'an, Guilin e Shanghai](https://go.kibotours.com/viaggi/cina-guilin-2027/): 12 giorni / 9 notti in Cina, marzo 2027 – dicembre 2027, da € 1.835 a persona
@@ -17,6 +18,7 @@
 - [Il Giappone da Est a Ovest](https://go.kibotours.com/viaggi/giappone-est-ovest-2027/): 11 giorni / 10 notti in Giappone, date libere, nov 2026 – set 2027, da € 1.415 a persona
 - [Giappone Kokoro: Tokyo, Kyoto, Kanazawa e Shirakawa-go in dieci giorni](https://go.kibotours.com/viaggi/giappone-kokoro-2027/): 10 giorni / 9 notti in Giappone, aprile 2027 – novembre 2027, da € 2.195 a persona
 - [Tokyo, Kyoto, Osaka e le spiagge di Okinawa](https://go.kibotours.com/viaggi/giappone-okinawa-2027/): 13 giorni / 12 notti in Giappone, date libere, 6 ott 2026 – 18 set 2027, da € 1.645 a persona
+- [Semplicemente Giappone: Tokyo, Kyoto, Kanazawa e Takayama con il Japan Rail Pass](https://go.kibotours.com/viaggi/giappone-semplicemente-2027/): 10 giorni / 9 notti, da Tokyo a Tokyo, febbraio 2027 – aprile 2028, da € 2.165 a persona
 - [Grand Indochina: Laos, Vietnam e i templi di Angkor in tredici giorni](https://go.kibotours.com/viaggi/grand-indochina-2027/): 13 giorni / 12 notti in Laos, Vietnam e Cambogia, dicembre 2026 – ottobre 2027, da € 1.475 a persona
 - [India del Nord, Maldive e Dubai: dal Taj Mahal all'oceano](https://go.kibotours.com/viaggi/india-maldive-dubai-2027/): 22 giorni / 21 notti, di cui una in volo, date libere, da € 1.999 a persona
 - [India del Nord classica: Delhi, Varanasi, Khajuraho, Agra e Jaipur in dieci giorni con guida in italiano](https://go.kibotours.com/viaggi/india-nord-classica-2027/): 10 giorni / 9 notti in India, novembre 2026 – dicembre 2027, da € 1.955 a persona
@@ -25,8 +27,10 @@
 - [Malesia, da Singapore a Penang](https://go.kibotours.com/viaggi/malesia-singapore-penang-2027/): 6 giorni / 5 notti, da Singapore a Penang, novembre 2026 – marzo 2027, da € 1.675 a persona
 - [Le meraviglie di Mauritius: sette notti al mare a Balaclava e il tour del sud dell'isola](https://go.kibotours.com/viaggi/mauritius-meraviglie-2027/): 8 giorni / 7 notti a Mauritius, novembre 2026 – ottobre 2027, da € 1.015 a persona
 - [Messico classico: dalla capitale al Chiapas e allo Yucatán](https://go.kibotours.com/viaggi/messico-classico-2027/): 10 giorni / 9 notti in Messico, gennaio 2027 – dicembre 2027, da € 2.485 a persona
+- [Messico coloniale: San Miguel de Allende, Guanajuato, Guadalajara e Morelia](https://go.kibotours.com/viaggi/messico-coloniale-2027/): 8 giorni / 7 notti, da Città del Messico a Città del Messico, gennaio 2027 – dicembre 2027, da € 1.875 a persona
 - [Meraviglie del Messico: Città del Messico, Chiapas e Yucatán in otto giorni](https://go.kibotours.com/viaggi/messico-meraviglie-2027/): 8 giorni / 7 notti in Messico, dicembre 2026 – dicembre 2027, da € 1.955 a persona
 - [Namibia in fly & drive: Kalahari, Sossusvlei, Swakopmund, Damaraland ed Etosha](https://go.kibotours.com/viaggi/namibia-fly-drive-2027/): 12 giorni / 11 notti in Namibia, gennaio 2027 – ottobre 2027, da € 3.385 a persona
+- [New York Horizon: Manhattan, Bushwick, Harlem, il Summit e The Edge](https://go.kibotours.com/viaggi/new-york-horizon-2027/): 6 giorni / 5 notti a New York, marzo 2027 – gennaio 2028, da € 1.485 a persona
 - [Una settimana a New York, con la città già in tasca](https://go.kibotours.com/viaggi/new-york-inverno-2026-27/): 8 giorni / 7 notti a New York, date libere, 15 ott 2026 – 22 mar 2027, da € 1.265 a persona
 - [La Mela di Kibo: Manhattan, Harlem, Brooklyn e la Statua della Libertà in sei giorni](https://go.kibotours.com/viaggi/new-york-per-mano-2026-27/): 6 giorni / 5 notti a New York, novembre 2026 – gennaio 2027, da € 1.775 a persona
 - [Oman classico: Muscat, le montagne, il deserto e la costa in otto giorni](https://go.kibotours.com/viaggi/oman-classico-2027/): 8 giorni / 7 notti in Oman, novembre 2026 – ottobre 2027, da € 1.095 a persona
@@ -38,7 +42,9 @@
 - [Le gemme del Siam: dal fiume Kwai a Chiang Mai in sette giorni](https://go.kibotours.com/viaggi/thailandia-gemme-del-siam/): 7 giorni / 6 notti, novembre 2026 – ottobre 2027, da € 995 a persona
 - [Thailandia dell'Isaan e il Mekong: da Bangkok a Udon Thani in piccolo gruppo](https://go.kibotours.com/viaggi/thailandia-isaan-mekong-2027/): 4 giorni / 3 notti nel Nordest della Thailandia, gennaio 2027 – ottobre 2027, da € 835 a persona
 - [Thailandia, quattro isole in dodici giorni: Krabi, Koh Lanta, Phi Phi e Phuket](https://go.kibotours.com/viaggi/thailandia-isole-2027/): 12 giorni / 11 notti in Thailandia, date libere, ott 2026 – ott 2027, da € 875 a persona
+- [Thailandia, la Terra dei Sorrisi: Bangkok, Sukhothai, il Triangolo d'Oro e Chiang Mai](https://go.kibotours.com/viaggi/thailandia-terra-dei-sorrisi-2027/): 7 giorni / 6 notti da Bangkok a Chiang Mai, gennaio 2027 – ottobre 2027, da € 1.085 a persona
 - [Le grandi città dell'Est, da New York a New York: Niagara, Washington e Philadelphia](https://go.kibotours.com/viaggi/usa-grandi-citta-est-2027/): 8 giorni / 7 notti tra Stati Uniti e Canada, maggio 2027 – settembre 2027, da € 1.532 a persona
+- [West by Southwest: da Los Angeles a San Francisco attraverso i parchi dell'Ovest](https://go.kibotours.com/viaggi/usa-west-by-southwest-2027/): 11 giorni / 10 notti da Los Angeles a San Francisco, aprile 2027 – ottobre 2027, da € 2.695 a persona
 - [Western Trails: l'Ovest americano in nove giorni, dal Grand Canyon a Las Vegas](https://go.kibotours.com/viaggi/usa-western-trails-2027/): 9 giorni / 8 notti negli Stati Uniti, luglio 2027 – settembre 2027, da € 1.765 a persona
 - [Uzbekistan classico: Khiva, Bukhara e Samarcanda](https://go.kibotours.com/viaggi/uzbekistan-classico-2027/): 8 giorni / 7 notti in Uzbekistan, 101 partenze, nov 2026 – dic 2027, da € 1.155 a persona
 - [Vietnam da nord a sud: Hanoi, la baia di Halong, Hue, Hoi An e Saigon](https://go.kibotours.com/viaggi/vietnam-nord-sud-2027/): 9 giorni / 8 notti in Vietnam, date libere, ott 2026 – ott 2027, da € 1.075 a persona

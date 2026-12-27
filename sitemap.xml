@@ -1,10 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://go.kibotours.com/</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://go.kibotours.com/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.6</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/bali-round-trip-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/cambogia-classica-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://go.kibotours.com/viaggi/canada-selvaggio-west-2027/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://go.kibotours.com/viaggi/canada-tesori-orientale-2027/</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/cambogia-tonle-sap-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/canada-selvaggio-west-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/canada-tesori-orientale-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/cina-guilin-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/cina-pechino-xian-shanghai-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/corea-circuito-2027/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -14,6 +15,7 @@
   <url><loc>https://go.kibotours.com/viaggi/giappone-est-ovest-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/giappone-kokoro-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/giappone-okinawa-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/giappone-semplicemente-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/grand-indochina-2027/</loc><lastmod>2026-11-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/india-maldive-dubai-2027/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/india-nord-classica-2027/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -22,8 +24,10 @@
   <url><loc>https://go.kibotours.com/viaggi/malesia-singapore-penang-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/mauritius-meraviglie-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/messico-classico-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/messico-coloniale-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/messico-meraviglie-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/namibia-fly-drive-2027/</loc><lastmod>2026-11-13</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/new-york-horizon-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/new-york-inverno-2026-27/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/new-york-per-mano-2026-27/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/oman-classico-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -35,7 +39,9 @@
   <url><loc>https://go.kibotours.com/viaggi/thailandia-gemme-del-siam/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/thailandia-isaan-mekong-2027/</loc><lastmod>2026-11-14</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/thailandia-isole-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/thailandia-terra-dei-sorrisi-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/usa-grandi-citta-est-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://go.kibotours.com/viaggi/usa-west-by-southwest-2027/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/usa-western-trails-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/uzbekistan-classico-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://go.kibotours.com/viaggi/vietnam-nord-sud-2027/</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
